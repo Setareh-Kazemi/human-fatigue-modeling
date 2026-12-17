@@ -68,7 +68,22 @@ The [figures](figures) folder contains `Simulated_Workstation.png` (the workstat
    - **RPE:** Borg CR-10 rating.
    - **Upper-arm movement:** the standard deviation of the upper-arm accelerometer magnitude in 1-minute epochs (mg), shown on the same clock as the RPE and MVIC measurements.
  
-Time is measured from the first MVIC of a session. Work periods are labeled W1–W3 and rest breaks R1–R2 (shaded). Dotted vertical lines mark work periods that ended early because of exhaustion. MVIC is not measured during breaks, so dashed lines connect the last test before and the first test after each break. "End" is the time of the last RPE or MVIC measurement. Participants 9 (male) and 15 (female) are the two participants shown in Figure 2 of the paper.
+Time is measured from the first MVIC of a session. Work periods are labeled W1–W3 and rest breaks R1–R2 (shaded). Dotted vertical lines mark work periods that ended early because of exhaustion. MVIC is not measured during breaks, so dashed lines connect the last test before and the first test after each break. "End" is the time of the last RPE or MVIC measurement.
+
+### Representative example (participants 9 and 15)
+
+The figure below shows participant 9 (male) and participant 15 (female) across the four load–pace conditions. These two participants were selected because their figures include both work periods that were completed in full and work periods that ended early because of exhaustion.
+
+![Representative fatigue and recovery trajectories for participants 9 and 15](figures/fig_paper_timeline_2.png)
+
+How to read the figure:
+
+- **Rows:** MVIC ratio, RPE, and upper-arm movement (see the row definitions above).
+- **Columns:** the four load–pace conditions. Panel (a) is participant 9 (male) and panel (b) is participant 15 (female).
+- **Work and rest:** W1–W3 are the work periods and R1–R2 are the rest breaks (shaded). Time is measured from the first MVIC of a session.
+- **Early endings:** dotted vertical lines mark work periods that ended early because of exhaustion. For example, participant 15 stopped early in all three work periods at 2.5 kg and 5 bpm, whereas participant 9 completed the first work period in every condition.
+- **Asynchronous measurements:** MVIC is not measured during breaks, so dashed lines connect the last test before and the first test after each break. RPE is recorded throughout work and rest, and upper-arm movement is continuous.
+- **"End":** the time of the last RPE or MVIC measurement in a session.
  
 ---
 ## Data Considerations and Known Limitations:
